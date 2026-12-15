@@ -75,3 +75,4 @@ Logs are written to `%LOCALAPPDATA%\CloStandalone\logs` in per-container folders
 Clo Standalone 2026 is an independent desktop application and is not affiliated with, sponsored by, or endorsed by any vendor whose virtualization or container technology it references. Product names and trademarks belong to their respective owners. Builds, bundled runtimes, and supported Windows versions are listed in the release notes on each version's page.
 
 <!-- m:609aec0f10 -->
+
